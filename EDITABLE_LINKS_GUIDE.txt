@@ -1,0 +1,295 @@
+================================================================================
+🔗 COMPLETE GUIDE TO EDIT ALL LINKS IN YOUR PORTFOLIO
+================================================================================
+
+This guide shows you EXACTLY where to edit each link in your portfolio.
+
+File to Edit: c:\xampp\htdocs\FUTURE_FS_01\index.html
+
+================================================================================
+1️⃣ SOCIAL MEDIA LINKS (Hero Section - Top of Page)
+================================================================================
+
+Location: Around Line 50-54
+
+CURRENT CODE:
+<a href="https://github.com/Elias-MS" target="_blank">
+<a href="https://www.linkedin.com/in/elias-shumuye" target="_blank">
+<a href="https://t.me/Ella_DMME" target="_blank">
+<a href="mailto:eliasshumuye16@gmail.com">
+
+HOW TO EDIT:
+→ GitHub: Replace "Elias-MS" with your GitHub username
+→ LinkedIn: Replace "elias-shumuye" with your LinkedIn username
+→ Telegram: Replace "Ella_DMME" with your Telegram username
+→ Email: Replace "eliasshumuye16@gmail.com" with your email
+
+EXAMPLE:
+If your GitHub is "newusername", change to:
+<a href="https://github.com/newusername" target="_blank">
+
+================================================================================
+2️⃣ PROJECT LINKS (Projects Section)
+================================================================================
+
+Location: Around Lines 150-250 (4 projects)
+
+PROJECT 1 - Transportation Management System:
+<a href="#" class="btn-small">Live Demo</a>
+<a href="https://github.com/Elias-MS" class="btn-small">Source Code</a>
+
+PROJECT 2 - E-Commerce Management:
+<a href="#" class="btn-small">Desktop App</a>
+<a href="https://github.com/Elias-MS" class="btn-small">Source Code</a>
+
+PROJECT 3 - Campus Cafeteria:
+<a href="#" class="btn-small">Android App</a>
+<a href="https://github.com/Elias-MS" class="btn-small">Source Code</a>
+
+PROJECT 4 - Student Management:
+<a href="#" class="btn-small">View Details</a>
+<a href="https://github.com/Elias-MS" class="btn-small">Source Code</a>
+
+HOW TO EDIT:
+1. Replace "#" with actual project URL (if deployed)
+2. Replace "https://github.com/Elias-MS" with specific project repo
+   Example: "https://github.com/Elias-MS/Transportation-System"
+
+================================================================================
+3️⃣ CONTACT INFORMATION (Contact Section)
+================================================================================
+
+Location: Around Lines 280-300
+
+CURRENT:
+<p>eliasshumuye16@gmail.com</p>
+<p>+251 95 603 7886</p>
+<p>@Ella_DMME</p>
+<p>Ethiopia</p>
+
+HOW TO EDIT:
+→ Email: Change to your email
+→ Phone: Change to your phone number
+→ Telegram: Change to your Telegram username
+→ Location: Change to your city/country
+
+================================================================================
+4️⃣ FOOTER LINKS (Bottom of Page)
+================================================================================
+
+Location: Around Lines 380-385
+
+CURRENT CODE:
+<a href="https://github.com/Elias-MS" target="_blank">
+<a href="https://www.linkedin.com/in/elias-shumuye" target="_blank">
+<a href="https://t.me/Ella_DMME" target="_blank">
+
+HOW TO EDIT:
+Same as Hero Section (see #1 above)
+
+================================================================================
+5️⃣ RESUME DOWNLOAD BUTTON (Optional)
+================================================================================
+
+Location: Around Line 270
+
+CURRENT (Commented Out):
+<!-- <a href="files/resume.pdf" ... >Download Resume</a> -->
+
+HOW TO ENABLE:
+1. Add your resume.pdf to: files/resume.pdf
+2. Remove the <!-- and --> around the line
+3. The download button will appear!
+
+================================================================================
+📝 STEP-BY-STEP EDITING INSTRUCTIONS
+================================================================================
+
+METHOD 1: Using Notepad (Simple)
+---------------------------------
+1. Right-click on: index.html
+2. Choose "Open with" → Notepad
+3. Press Ctrl+F to search
+4. Type the text you want to change
+5. Replace with your new text
+6. Save (Ctrl+S)
+
+METHOD 2: Using VS Code (Recommended)
+--------------------------------------
+1. Open VS Code
+2. File → Open Folder → Select FUTURE_FS_01
+3. Click on index.html
+4. Press Ctrl+F to search
+5. Make your changes
+6. Save (Ctrl+S)
+
+METHOD 3: Using Search and Replace
+-----------------------------------
+1. Open index.html in any editor
+2. Press Ctrl+H (Replace)
+3. Find: "Elias-MS"
+4. Replace with: "YourNewUsername"
+5. Click "Replace All"
+6. Save
+
+================================================================================
+🔍 WHAT TO SEARCH FOR (Quick Find)
+================================================================================
+
+To find specific sections quickly, search for:
+
+→ Social links: Search for "social-links"
+→ Projects: Search for "projects-grid"
+→ Contact: Search for "contact-info"
+→ Footer: Search for "footer"
+→ Email: Search for "eliasshumuye16@gmail.com"
+→ Phone: Search for "+251 95 603 7886"
+→ GitHub: Search for "Elias-MS"
+→ LinkedIn: Search for "elias-shumuye"
+→ Telegram: Search for "Ella_DMME"
+
+================================================================================
+✅ COMMON EDITS CHECKLIST
+================================================================================
+
+SOCIAL MEDIA:
+[ ] Updated GitHub username in 3 places (Hero, Projects, Footer)
+[ ] Updated LinkedIn profile link
+[ ] Updated Telegram username
+[ ] Updated email address
+
+CONTACT INFO:
+[ ] Updated email in Contact section
+[ ] Updated phone number
+[ ] Updated Telegram handle
+[ ] Updated location if needed
+
+PROJECTS:
+[ ] Added live demo links (if available)
+[ ] Added specific GitHub repo links
+[ ] Updated project descriptions if needed
+
+RESUME:
+[ ] Added resume.pdf file
+[ ] Uncommented download button
+
+================================================================================
+💡 TIPS FOR EDITING
+================================================================================
+
+1. BACKUP FIRST:
+   → Copy index.html before editing
+   → Name it: index-backup.html
+
+2. TEST AFTER CHANGES:
+   → Refresh browser: http://localhost/FUTURE_FS_01/
+   → Click all links to verify they work
+   → Check mobile view (F12 → Toggle device)
+
+3. COMMON MISTAKES:
+   → Don't remove quotes around URLs
+   → Don't break the HTML tags
+   → Keep target="_blank" for external links
+   → Save the file after editing!
+
+4. IF SOMETHING BREAKS:
+   → Restore from backup
+   → Check for missing quotes or brackets
+   → Make sure you didn't delete any HTML tags
+
+================================================================================
+🎯 SPECIFIC LINK UPDATE EXAMPLES
+================================================================================
+
+EXAMPLE 1: Change GitHub Username
+----------------------------------
+FIND:
+href="https://github.com/Elias-MS"
+
+REPLACE WITH:
+href="https://github.com/YourNewUsername"
+
+EXAMPLE 2: Add Specific Project Repo
+-------------------------------------
+FIND:
+href="https://github.com/Elias-MS"
+
+REPLACE WITH:
+href="https://github.com/Elias-MS/ProjectName"
+
+EXAMPLE 3: Add Live Demo Link
+------------------------------
+FIND:
+href="#"
+
+REPLACE WITH:
+href="https://your-project-demo.com"
+
+EXAMPLE 4: Change Email
+-----------------------
+FIND:
+eliasshumuye16@gmail.com
+
+REPLACE WITH:
+your-new-email@example.com
+
+================================================================================
+🚨 IMPORTANT: THINGS NOT TO CHANGE
+================================================================================
+
+DON'T change these:
+→ target="_blank" (opens links in new tab)
+→ class="..." (CSS styling classes)
+→ <i class="fab fa-..."> (icon codes)
+→ HTML tags like <a>, </a>, <div>, etc.
+
+ONLY change:
+→ URLs inside href="..."
+→ Text between <p>...</p>
+→ Your personal information
+
+================================================================================
+📞 NEED HELP?
+================================================================================
+
+If you need to change something and can't find it:
+
+1. Search for the visible text on your website
+2. That will help you find the right section in HTML
+3. Edit carefully and save
+4. Refresh browser to see changes
+
+Example:
+→ Want to change your phone number?
+→ Search for "+251 95 603 7886" in index.html
+→ Change it to your new number
+→ Save and refresh!
+
+================================================================================
+✅ AFTER EDITING CHECKLIST
+================================================================================
+
+[ ] Saved the file (Ctrl+S)
+[ ] Refreshed browser (Ctrl+F5)
+[ ] Tested all links by clicking them
+[ ] Verified email opens mail client
+[ ] Verified Telegram opens Telegram
+[ ] Verified GitHub/LinkedIn open correctly
+[ ] Checked mobile view works
+[ ] No broken links or missing images
+
+================================================================================
+🎉 YOU'RE DONE!
+================================================================================
+
+Your portfolio links are now updated and personalized!
+
+Remember:
+→ Always save after editing
+→ Test everything in browser
+→ Keep a backup before major changes
+→ Links should open in new tabs (target="_blank")
+
+Good luck with your portfolio! 🚀
+
+================================================================================

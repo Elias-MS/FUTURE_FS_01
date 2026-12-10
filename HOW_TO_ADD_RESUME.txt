@@ -1,0 +1,90 @@
+================================================================================
+HOW TO ADD YOUR RESUME PDF
+================================================================================
+
+To enable the "Download Resume" button on your portfolio:
+
+STEP 1: Create Your Resume PDF
+-------------------------------
+You can create your resume using:
+→ Microsoft Word (Save As → PDF)
+→ Google Docs (File → Download → PDF)
+→ Canva (https://www.canva.com/resumes/)
+→ Resume builders online
+
+STEP 2: Add the PDF File
+-------------------------
+1. Save your resume as: resume.pdf
+2. Copy it to this folder: c:\xampp\htdocs\FUTURE_FS_01\files\
+3. Make sure the filename is exactly "resume.pdf" (lowercase)
+
+STEP 3: Enable the Download Button
+-----------------------------------
+1. Open: c:\xampp\htdocs\FUTURE_FS_01\index.html
+2. Find this section (around line 300):
+
+   <!-- Uncomment below when you have your resume PDF ready -->
+   <!-- <a href="files/resume.pdf" class="btn btn-primary" download><i class="fas fa-download"></i> Download Resume</a> -->
+
+3. Remove the <!-- and --> to uncomment it:
+
+   <a href="files/resume.pdf" class="btn btn-primary" download><i class="fas fa-download"></i> Download Resume</a>
+
+4. You can also remove or comment out the "Contact Me" button if you want
+
+STEP 4: Test
+------------
+1. Refresh your portfolio page
+2. Scroll to the Resume section
+3. Click "Download Resume" button
+4. Your PDF should download!
+
+================================================================================
+YOUR RESUME SHOULD INCLUDE:
+================================================================================
+
+✓ Personal Information:
+  → Full Name: Elias Shumuye
+  → Email: eliasshumuye16@gmail.com
+  → Phone: +251 95 603 7886
+  → LinkedIn: https://www.linkedin.com/in/elias-shumuye
+  → GitHub: https://github.com/Elias-MS
+
+✓ Professional Summary:
+  Information Technology student at Aksum University with practical 
+  experience in full-stack development, software engineering, and 
+  database management. Completed CodeAlpha internship.
+
+✓ Education:
+  → Bachelor of Science in Information Technology
+  → Aksum University
+  → Present
+
+✓ Technical Skills:
+  → Languages: Java, C#, PHP, JavaScript, HTML, CSS
+  → Databases: MySQL, SQL Server, SQLite
+  → Tools: Android Studio, Visual Studio, Git, VS Code
+  → Frameworks: .NET, Android SDK
+
+✓ Experience:
+  → CodeAlpha Full-Stack Development Internship
+  → Personal Software Projects
+
+✓ Projects:
+  → Transportation Management System (PHP, MySQL)
+  → E-Commerce Management System (C#, SQL Server)
+  → Smart Campus Cafeteria System (Java, Android)
+  → Student Management System (C#, SQL Server)
+
+✓ Certifications:
+  → CodeAlpha Full-Stack Development (if you have certificate)
+  → Any other relevant certificates
+
+================================================================================
+QUICK TIP:
+================================================================================
+
+For now, the "Contact Me" button is working. 
+Once you have your resume PDF ready, just follow the steps above!
+
+================================================================================
